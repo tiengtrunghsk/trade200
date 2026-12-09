@@ -3,8 +3,8 @@ window.FOREX_API_BASE = "https://investforex.onrender.com";
 
 // Firebase Authentication dùng chung tài khoản đã cấp trong Firestore.
 window.FOREX_FIREBASE_CONFIG = {
-  apiKey: "AIzaSyA8VlFQvE_om-51pxffgd7hd2Ud6hQm11k",
-  authDomain: "hoc-tieng-trung-64b8d.firebaseapp.com",
+  apiKey: "AIzaSyA8VlFQvEhg_om-51pxffgd7hd2Ud6hQm11k",
+  authDomain: "hhh-tieng-trung-64b8d.firebaseapp.com",
   projectId: "hoc-tieng-trung-64b8d",
   storageBucket: "hoc-tieng-trung-64b8d.appspot.com",
   messagingSenderId: "614326539390",
